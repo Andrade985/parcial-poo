@@ -30,4 +30,4 @@ Este proyecto implementa un sistema básico de gestión de biblioteca aplicando 
 
 1. Descargar el repositorio.
 2. Compilar los archivos .java
-3. Ejecutar los prograamas
+3. Ejecutar los programas
