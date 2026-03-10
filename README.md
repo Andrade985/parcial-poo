@@ -28,6 +28,6 @@ Este proyecto implementa un sistema básico de gestión de biblioteca aplicando 
 
 ## Ejecución
 
-1. Clonar el repositorio.
-2. Abrir el proyecto en Visual Studio Code.
-3. Ejecutar la clase Main.java.
+1. Descargar el repositorio.
+2. Compilar los archivos .java
+3. Ejecutar los prograamas
